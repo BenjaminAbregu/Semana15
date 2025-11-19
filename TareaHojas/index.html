@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NovaTech Pro — Transformación Digital para PYMEs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+
+  <meta name="theme-color" content="#004d40">
+</head>
+<body class="font-sans antialiased text-gray-800 bg-gray-50">
+
+    <header class="fixed top-0 w-full z-50">
+    <nav class="bg-[#004d40]/95 backdrop-blur-md text-white shadow-sm">
+      <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+        <a href="#inicio" class="flex items-center gap-3">
+          <span class="inline-block w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-white font-bold">N</span>
+          <span class="hidden md:inline-block font-semibold text-lg tracking-wide">NovaTech Pro</span>
+        </a>
+        <ul class="hidden md:flex items-center gap-6 text-sm">
+          <li><a href="#inicio" class="py-2 px-3 rounded-md hover:bg-white/10 transition">Inicio</a></li>
+          <li><a href="#soluciones" class="py-2 px-3 rounded-md hover:bg-white/10 transition">Soluciones</a></li>
+          <li><a href="#clientes" class="py-2 px-3 rounded-md hover:bg-white/10 transition">Clientes</a></li>
+          <li><a href="#contacto" class="py-2 px-3 rounded-md hover:bg-white/10 transition">Contáctanos</a></li>
+        </ul>
+        <div class="md:hidden">
+          <button id="btn-menu" aria-label="Abrir menú" class="p-2 rounded-md hover:bg-white/10 transition">
+            <i class="bi bi-list text-2xl"></i>
+          </button>
+        </div>
+      </div>
+      <div id="mobileNav" class="hidden md:hidden px-6 pb-4">
+        <ul class="flex flex-col gap-2">
+          <li><a href="#inicio" class="block py-2 rounded-md">Inicio</a></li>
+          <li><a href="#soluciones" class="block py-2 rounded-md">Soluciones</a></li>
+          <li><a href="#clientes" class="block py-2 rounded-md">Clientes</a></li>
+          <li><a href="#contacto" class="block py-2 rounded-md">Contáctanos</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main class="pt-24">
+    <section id="inicio" class="bg-gradient-to-r from-[#003c33] to-[#00695c] text-white py-20 px-6 transition duration-300">
+      <div class="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center gap-10">
+
+        <div class="w-full md:w-1/2 text-center md:text-left space-y-6">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">Transformación digital que impulsa resultados.</h1>
+          <p class="text-lg sm:text-xl leading-relaxed opacity-90">Diseñamos soluciones digitales a medida para PYMEs que buscan escalar con eficiencia, seguridad e innovación.</p>
+
+          <div class="mt-4">
+            <a href="#soluciones" class="inline-block btncustom text-[#004d40] bg-white font-semibold rounded-lg px-6 py-3 shadow-md transition duration-300 hover:translate-y-[-2px]">Ver Soluciones</a>
+          </div>
+        </div>
+        <div class="w-full md:w-1/2 flex items-center justify-center">
+          <div class="w-full max-w-md">
+            <svg viewBox="0 0 600 400" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración moderna">
+              <rect x="0" y="0" width="600" height="400" rx="20" fill="rgba(255,255,255,0.06)" />
+              <g transform="translate(30,30)">
+                <circle cx="120" cy="80" r="56" fill="white" opacity="0.12"></circle>
+                <rect x="220" y="40" width="240" height="160" rx="12" fill="white" opacity="0.08"></rect>
+                <rect x="40" y="200" width="160" height="120" rx="12" fill="white" opacity="0.06"></rect>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="soluciones" class="py-16 px-6">
+      <div class="max-w-7xl mx-auto">
+        <h2 class="text-3xl font-semibold mb-8 text-[#003c33]">Nuestras Soluciones</h2>
+
+        <div class="flex flex-col md:flex-row gap-10 items-center mb-12">
+          <img src="https://www.ceupe.com/images/easyblog_articles/3996/b2ap3_amp_tecnologia-empresarial.jpg" alt="Consultoría" class="w-full md:w-1/2 rounded-lg shadow-sm object-cover">
+          <div class="w-full md:w-1/2 space-y-4">
+            <h3 class="text-xl font-semibold leading-relaxed">Consultoría Estratégica</h3>
+            <p class="text-lg leading-relaxed">Acompañamos a tu empresa en la definición de una hoja de ruta tecnológica alineada con objetivos comerciales, reduciendo riesgos y maximizando oportunidades.</p>
+            <ul class="space-y-2 text-base">
+              <li>• Auditoría digital y diagnóstico</li>
+              <li>• Roadmap tecnológico y priorización</li>
+              <li>• Gobernanza y medición de KPIs</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row-reverse gap-10 items-center mb-12">
+          <img src="https://media.licdn.com/dms/image/v2/D5612AQHjUATPaHEhSw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1680287755908?e=2147483647&v=beta&t=xkf2Pnd3absP3S00ADcp22_OFwhy3cDmHeFWpPj5is0" alt="Desarrollo" class="w-full md:w-1/2 rounded-lg shadow-sm object-cover">
+          <div class="w-full md:w-1/2 space-y-4">
+            <h3 class="text-xl font-semibold leading-relaxed">Desarrollo a Medida</h3>
+            <p class="text-lg leading-relaxed">Soluciones de software a la medida: plataformas web, aplicaciones y automatizaciones pensadas para escalar y mejorar procesos.</p>
+            <ul class="space-y-2 text-base">
+              <li>• Arquitecturas escalables</li>
+              <li>• Integración con sistemas existentes</li>
+              <li>• Seguridad y buenas prácticas</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-10 items-center mb-4">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=ijkl" alt="Crecimiento Digital" class="w-full md:w-1/2 rounded-lg shadow-sm object-cover">
+          <div class="w-full md:w-1/2 space-y-4">
+            <h3 class="text-xl font-semibold leading-relaxed">Crecimiento Digital</h3>
+            <p class="text-lg leading-relaxed">Estrategias de marketing digital y crecimiento basadas en datos para atraer clientes y convertir con eficiencia.</p>
+            <ul class="space-y-2 text-base">
+              <li>• Estrategias inbound/media</li>
+              <li>• Optimización de conversiones (CRO)</li>
+              <li>• Analítica y aprendizaje continuo</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="clientes" class="py-16 px-6 bg-gray-100">
+      <div class="max-w-7xl mx-auto">
+        <h2 class="text-3xl font-semibold mb-8 text-[#003c33]">Nuestros Clientes</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+            <div class="flex items-center justify-center mb-4">
+              <i class="bi bi-building text-5xl"></i>
+            </div>
+            <h4 class="font-semibold">Comercial Andina</h4>
+            <p class="mt-3 text-sm leading-relaxed text-gray-600">"NovaTech Pro nos ayudó a digitalizar procesos clave; ahora operamos con mayor rapidez y control."</p>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+            <div class="flex items-center justify-center mb-4">
+              <i class="bi bi-shop-window text-5xl"></i>
+            </div>
+            <h4 class="font-semibold">Tienda Central</h4>
+            <p class="mt-3 text-sm leading-relaxed text-gray-600">"Un partner confiable, excelente comunicación y entregables a tiempo."</p>
+          </div>
+          <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+            <div class="flex items-center justify-center mb-4">
+              <i class="bi bi-graph-up text-5xl"></i>
+            </div>
+            <h4 class="font-semibold">Logística Plus</h4>
+            <p class="mt-3 text-sm leading-relaxed text-gray-600">"Mejoramos conversiones y eficiencia operativa tras su intervención."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contacto" class="py-16 px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl font-semibold mb-6 text-[#003c33]">Contacta con nosotros</h2>
+        <p class="mb-8 text-lg leading-relaxed">Cuéntanos tu reto y te mostraremos cómo podemos ayudar a tu negocio a transformarse.</p>
+        <form id="contactForm" class="max-w-lg mx-auto text-left space-y-4 bg-white rounded-xl p-6 shadow-md" novalidate>
+          <div>
+            <label for="name" class="block text-sm font-medium mb-1">Nombre</label>
+            <input id="name" name="name" type="text" required class="w-full border rounded-lg p-3 focus:ring focus:ring-[#004d40]" />
+            <p class="mt-1 text-sm text-red-600 hidden" id="err-name">Por favor ingresa tu nombre.</p>
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium mb-1">Correo electrónico</label>
+            <input id="email" name="email" type="email" required class="w-full border rounded-lg p-3 focus:ring focus:ring-[#004d40]" />
+            <p class="mt-1 text-sm text-red-600 hidden" id="err-email">Por favor ingresa un correo válido.</p>
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium mb-1">Mensaje</label>
+            <textarea id="message" name="message" rows="5" required class="w-full border rounded-lg p-3 focus:ring focus:ring-[#004d40]"></textarea>
+            <p class="mt-1 text-sm text-red-600 hidden" id="err-message">Escribe un mensaje.</p>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="inline-block bg-[#004d40] hover:bg-[#00695c] text-white font-semibold rounded-lg px-6 py-3 transition">Enviar Mensaje</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-[#002f2a] text-white py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <div class="mb-4">
+        <span class="font-bold text-lg">NovaTech Pro</span>
+      </div>
+      <p class="text-sm opacity-90">© <span id="anio"></span> NovaTech Pro — Soluciones digitales para PYMEs. Todos los derechos reservados.</p>
+      <script src="script.js"></script>
+    </div>
+  </footer>
+</body>
+  
+
+
+
+
